@@ -1,4 +1,3 @@
-
 ## Introduction
 
 This document was written in pieces ca. 2008, and amended in 2009. Some of its
