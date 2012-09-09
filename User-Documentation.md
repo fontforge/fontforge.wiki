@@ -4,7 +4,7 @@ This page contains user supplied documentation as a supplement to the [main docu
 
 ### Step by Step Guides
   * [How to create anchors](How-To-Create-Anchors)
-  * [How to make colored fonts](http://article.gmane.org/gmane.comp.fonts.fontforge.user/2350)
+  * [How to make colored fonts](http://article.gmane.org/gmane.comp.fonts.fontforge.user/2350) (note there is a [Colorfont.js](http://manufacturaindependente.com/colorfont/) tool for doing this on the web)
 
 ### Other documentation
   * [FontForge's TTF hinting: how it works](How-TT-Hinting-Works)
