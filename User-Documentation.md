@@ -5,7 +5,6 @@ This page contains user supplied documentation as a supplement to the [main docu
 ### Step by Step Guides
   * [How to create anchors](How-To-Create-Anchors)
   * [How to make colored fonts](http://article.gmane.org/gmane.comp.fonts.fontforge.user/2350)
-  * [How to install FontForge](http://openfontlibrary.org/wiki/How_to_install_FontForge)
 
 ### Other documentation
   * [FontForge's TTF hinting: how it works](How-TT-Hinting-Works)
