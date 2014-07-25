@@ -11,6 +11,13 @@ file extension '.pe'.
 FontForge can also run scripts in the Python language, using the APIs documented in 
 ["Writing python scripts to change fonts in FontForge"](http://fontforge.org/python.html)
 
+The project README notes "... the testsuite is solely Python 3-compatible" and so you should
+write new tests using Python3.  FontForge must then be built with Python3.  You will need to tell
+the configure step to use Python3
+```
+      PYTHON=python3 ./configure 
+```
+
 
 ## Files and Directories
 
