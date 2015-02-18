@@ -3,4 +3,5 @@
 FontForge can be themed, and here are some themes to try out:
 
 - [Classic FontForge](Classic-Theme)
+- [Jeremie's Theme](https://github.com/fontforge/JeremiesTheme)
 - Please contribute your own!
