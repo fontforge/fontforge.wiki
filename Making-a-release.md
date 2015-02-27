@@ -20,4 +20,6 @@ After making the release:
 
 * create source packages and trigger Launchpad builds of the new release (See [Package Publishing](https://github.com/fontforge/fontforge/wiki/Package-Publishing))
 
+* Update https://github.com/Homebrew/homebrew/blob/master/Library/Formula/fontforge.rb
+
 * Update https://en.wikipedia.org/wiki/FontForge
