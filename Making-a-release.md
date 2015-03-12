@@ -41,3 +41,5 @@ After making the release:
 * update the mac downloads page
 
 * Update https://en.wikipedia.org/wiki/FontForge
+
+* Post an announcement on the fontforge-users and fontforge-developers mailing list
