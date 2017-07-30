@@ -4,7 +4,7 @@ This page lists documentation pages contributed by users, to be integrated into 
 
 ### Step by Step Guides
   * [How To Create Anchors](How-To-Create-Anchors)
-  * [How To Update FontForge's Unicode Support](Updating-Unicode-Support)
+  * [How To Update FontForge's Unicode Support](../How-To-Update-Unicode-Support)
   * [How To Make Colored Fonts](http://article.gmane.org/gmane.comp.fonts.fontforge.user/2350) (plus the [Colorfont.js](http://manufacturaindependente.com/colorfont/) tool for doing this on the web)
 
 ### Other documentation
