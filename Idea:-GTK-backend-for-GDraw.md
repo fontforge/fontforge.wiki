@@ -11,3 +11,6 @@ Drawbacks:
 * Drawing is going to be a pain, I see two solutions:
   * Fix everywhere that FF draws outside of expose/draw events to occur in the expose event (lots of work)
   * Make GDraw render to an off-screen surface, just blit that on expose (+request expose when detected as being outside of a paint cycle) instead (effectively triple buffering)
+
+Analysis:
+* Feasible. I forgot that I already use offscreen windows for child windows under GDK3. So always painting to an offscreen buffer should be fine. https://gist.github.com/jtanx/01f8bf19addeed79be1ff2cac86748d1
