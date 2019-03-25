@@ -14,3 +14,18 @@ Drawbacks:
 
 Analysis:
 * Feasible. I forgot that I already use offscreen windows for child windows under GDK3. So always painting to an offscreen buffer should be fine. https://gist.github.com/jtanx/01f8bf19addeed79be1ff2cac86748d1
+
+Render model:
+* Custom widget based off the GdkLayout widget.
+* It maintains an offscreen buffer that is created whenever the 'draw' signal is invoked.
+* On a draw call, it:
+  1. Cleans up any old cairo context, if present
+  2. Checks to see if it has an offscreen buffer, and that it's of the right size
+  3. If not, the buffer is recreated to the right size
+  4. Invokes the expose handler for any dirty regions that were marked by GDrawRequestExpose, or for the whole surface if the buffer had to be (re)created
+  5. Blits the surface to the cairo context provided by the draw handler 
+* To support drawing at arbitrary times, the widget allows for a cairo context to be created/returned. If the offscreen surface hasn't been created, then no context is returned, and no drawing is possible. If the surface has been created, a cairo context is created and returned on it. In this case, a redraw of the entire widget is queued.
+
+This *should* be enough to support GDraw. However, there are a few points of concern:
+* There's triple/quadruple buffering going on here; not sure how badly this will affect performance
+* We don't actually track the area that has changed whenever the cairo context is just obtained outside of a draw cycle, so we have to redraw the whole widget. Probably not too bad, since this should just be copying the whole buffer across, but still something to keep in mind
