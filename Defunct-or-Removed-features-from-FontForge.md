@@ -118,3 +118,17 @@ This hasn't been removed yet, but it is a strong candidate for removal.
 
 ### Future potential
 There are many reasons why we should move off GDraw, and use a standard UI toolkit. If/when that happens, this may serve to be of some benefit, but there's no reason to keep it around just for that (and it's easy enough to pull out of git history).
+
+## "Graphicore" python shell window (pycontrib)
+This added an interactive python shell activated from the tools menu. This is a potentially useful addition, but:
+
+### Reasons for removal
+* It relies on a fragile gxdraw interface not applicable to GGDKDraw
+* The version of `ipython_view.py` is very old, and the updated Accercizer version of this file is still somewhat out of date with IPython
+* Its implementation is based on the old pygtk GTK 2 interface, rather than the current PyGObject interfaces.
+
+### Removal
+Is in the process of being removed with [this](https://github.com/fontforge/fontforge/pull/3661) pull request.
+
+### Future potential
+It would be nice to support this via an updated `ipython_view.py` and different interfaces. However, it will either need to be added as a "core" function or based off some other graphics extension convention. The most likely means for the latter is some kind of GTK-based convention, used with GGDKDraw or some successor to that. 
