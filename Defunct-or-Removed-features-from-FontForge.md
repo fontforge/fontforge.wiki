@@ -99,7 +99,7 @@ There were a set of changes and Python scripts that made to make it possible to 
 * We're in the process of moving away from GXDraw
 
 ### Removal
-The issue to remove this is covered [here](https://github.com/fontforge/fontforge/issues/3656).
+The issue to remove this is covered [here](https://github.com/fontforge/fontforge/issues/3656) and the pull request is [here](https://github.com/fontforge/fontforge/pull/3662).
 
 ### Future potential
 Being able to extend the GUI is a nice idea. How this is done will need to change, as we shift towards using GDK/GTK.
