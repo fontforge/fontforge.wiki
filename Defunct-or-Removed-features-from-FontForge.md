@@ -114,7 +114,7 @@ This was a [partial, unfinished re-implementation](https://github.com/fontforge/
 
 
 ### Removal
-This hasn't been removed yet, but it is a strong candidate for removal.
+This has been removed with [this](https://github.com/fontforge/fontforge/pull/3660) pull request.
 
 ### Future potential
 There are many reasons why we should move off GDraw, and use a standard UI toolkit. If/when that happens, this may serve to be of some benefit, but there's no reason to keep it around just for that (and it's easy enough to pull out of git history).
@@ -128,7 +128,7 @@ This added an interactive python shell activated from the tools menu. This is a 
 * Its implementation is based on the old pygtk GTK 2 interface, rather than the current PyGObject interfaces.
 
 ### Removal
-Is in the process of being removed with [this](https://github.com/fontforge/fontforge/pull/3661) pull request.
+Is has been removed with [this](https://github.com/fontforge/fontforge/pull/3661) pull request.
 
 ### Future potential
 It would be nice to support this via an updated `ipython_view.py` and different interfaces. However, it will either need to be added as a "core" function or based off some other graphics extension convention. The most likely means for the latter is some kind of GTK-based convention, used with GGDKDraw or some successor to that. 
