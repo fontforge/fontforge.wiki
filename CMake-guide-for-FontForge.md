@@ -5,15 +5,15 @@ The simplest use case is:
 
 ```bash
 git clone https://github.com/fontforge/fontforge && cd fontforge && mkdir build && cd build
-cmake ..
-make -j4
-```
-
-It is however **strongly** recommended to use Ninja over make:
-
-```bash
 cmake -GNinja ..
 ninja
+```
+
+While using Ninja is **strongly** recommended, you can generate Makefiles instead:
+
+```bash
+cmake ..
+make -j4
 ```
 
 Unlike autotools, CMake *requires* out of source builds. In this case, I chose the `build` folder, but you could have named it anything, even placing it outside of the repo altogether. I suggest you use the `build` folder though, as the `.gitignore` has been configured to ignore it.
@@ -21,6 +21,8 @@ Unlike autotools, CMake *requires* out of source builds. In this case, I chose t
 When no arguments are specified, sensible defaults are chosen (as much as possible). This means:
 * Building with the GUI enabled (GDK3 by default)
 * Building with all dependencies enabled
+
+Also note that CMake caches variables between invocations, so it is not necessary to specify all options again if you want to rerun CMake with a different option. Conversely, because of the caching, sometimes you may need to clear out the build folder for a fully clean build.
 
 ## Configuration
 There are a number of configuration options that influence the build. These are specified by passing `-D` to cmake, e.g. `cmake -DENABLE_LIBSPIRO=no`. CMake is lenient in what it accepts as true/false for Boolean options. To inspect all available build options, look at the top-level `CMakeLists.txt` - all configurable items use the `build_option` macro.
