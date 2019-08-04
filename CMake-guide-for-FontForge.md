@@ -99,4 +99,10 @@ For developing on FontForge, it's strongly recommended to use `ccache` and the `
 cmake  -GNinja .. -DCMAKE_CXX_COMPILER_LAUNCHER=ccache -DCMAKE_C_COMPILER_LAUNCHER=ccache -DENABLE_MAINTAINER_TOOLS=1 -DCMAKE_BUILD_TYPE=Debug
 ```
 
+## Influencing the detection of libraries
 
+There are a number of methods to influence what libraries CMake will detect. How this is done varies from dependency to dependency, but in general:
+
+* Set `PKG_CONFIG_PATH` to influence packages detected by pkg-config
+* Set `CMAKE_FIND_ROOT_PATH`
+* Set package specific hints. E.g. [here](https://cmake.org/cmake/help/v3.12/module/FindPython3.html#hints) for Python
