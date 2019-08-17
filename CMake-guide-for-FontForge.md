@@ -98,7 +98,7 @@ For CMake less than 3.9, skipped tests are marked as passed, as otherwise skippe
 For developing on FontForge, it's strongly recommended to use `ccache` and the `Debug` build type:
 
 ```bash
-cmake  -GNinja .. -DCMAKE_CXX_COMPILER_LAUNCHER=ccache -DCMAKE_C_COMPILER_LAUNCHER=ccache -DENABLE_MAINTAINER_TOOLS=1 -DCMAKE_BUILD_TYPE=Debug
+cmake  -GNinja .. -DCMAKE_CXX_COMPILER_LAUNCHER=ccache -DCMAKE_C_COMPILER_LAUNCHER=ccache -DENABLE_MAINTAINER_TOOLS=1 -DCMAKE_BUILD_TYPE=Debug -DENABLE_DEBUG=1
 ```
 
 ## Influencing the detection of libraries
