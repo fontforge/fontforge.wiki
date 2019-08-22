@@ -81,8 +81,8 @@ There are a set of targets provided, which perform various actions. These are in
 |install                 |install             |Installs the relevant files to the given prefix. Set the environment variable DESTDIR to install to another location.|
 |uninstall               |uninstall           |Uninstalls installed files                         |
 |macbundle               |N/A                 |Generates the Mac bundle. Output will be in `${CMAKE_BUILD_DIR}/osx/FontForge.app`|
-|deb-src                 |deb-src*            |Generates a dist source archive with added Debian packaging metadata. Note the semantics of this is different to the old build system, which copied metadata and ran `debuild` in-source.|
-|rpm-spec                |rpm-src*            |Generates a spec file to be used with the `dist` source archive and `rpmbuild`.|
+|N/A - run Packaging/debian/setup-metadata.sh from an extracted dist archive                 |deb-src*            |Generates a dist source archive with added Debian packaging metadata. Note the semantics of this is different to the old build system, which copied metadata and ran `debuild` in-source.|
+|N/A - run Packaging/redhat/generate-spec.sh                |rpm-src*            |Generates a spec file to be used with the `dist` source archive and `rpmbuild`.|
 
 
 </details>
