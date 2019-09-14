@@ -4,16 +4,16 @@ This page gives an overview of how to use the CMake build system (in the context
 The simplest use case is:
 
 ```bash
-git clone https://github.com/fontforge/fontforge && cd fontforge && mkdir build && cd build
-cmake -GNinja ..
-ninja
+git clone https://github.com/fontforge/fontforge && cd fontforge
+cmake -B build -G Ninja -D CMAKE_BUILD_TYPE=Release
+cmake --build build
 ```
 
 While using Ninja is **strongly** recommended, you can generate Makefiles instead:
 
 ```bash
-cmake ..
-make -j4
+cmake -B build -D CMAKE_BUILD_TYPE=Release
+cmake --build build --parallel 4
 ```
 
 Unlike autotools, CMake *requires* out of source builds. In this case, I chose the `build` folder, but you could have named it anything, even placing it outside of the repo altogether. I suggest you use the `build` folder though, as the `.gitignore` has been configured to ignore it.
