@@ -16,7 +16,7 @@ cmake ..
 make -j4
 ```
 
-Unlike autotools, CMake *requires* out of source builds. In this case, I chose the `build` folder, but you could have named it anything, even placing it outside of the repo altogether. I suggest you use the `build` folder though, as the `.gitignore` has been configured to ignore it.
+Unlike autotools, this build system *requires* out of source builds. In this case, I chose the `build` folder, but you could have named it anything, even placing it outside of the repo altogether. I suggest you use the `build` folder though, as the `.gitignore` has been configured to ignore it.
 
 When no arguments are specified, sensible defaults are chosen (as much as possible). This means:
 * Building with the GUI enabled (GDK3 by default)
@@ -51,7 +51,6 @@ For `BOOL` options that default to true, if it requires a dependency, the build 
 |ENABLE_LIBTIFF          |`AUTO`             |--with-libtiff                                     |Builds with tiff support                                                                                                                                                                                                 |
 |ENABLE_WOFF2            |`AUTO`             |--enable-woff2                                     |Builds with woff2 support                                                                                                                                                                                                |
 |ENABLE_CODE_COVERAGE    |`BOOL` default off |--enable-code-coverage                             |Enables build flags that generates code coverage data. Should be done in conjunction with setting CMAKE_BUILD_TYPE to Debug                                                                                              |
-|ENABLE_DEBUG            |`BOOL` default off |--enable-debug                                     |Not particularly useful, defines FONTFORGE_DEBUG which enables some extra debugging information                                                                                                                          |
 |ENABLE_DEBUG_RAW_POINTS |`BOOL` default off |--enable-debug-raw-points                          |Add a raw mode to the points window of the debugger                                                                                                                                                                      |
 |ENABLE_FONTFORGE_EXTRAS |`BOOL` default off |--enable-fontforge-extras                          |Builds programs from the contrib directory                                                                                                                                                                               |
 |ENABLE_MAINTAINER_TOOLS |`BOOL` default off |--enable-maintainer-tools                          |Builds a bunch of maintainer tools                                                                                                                                                                                       |
@@ -100,7 +99,7 @@ For CMake less than 3.9, skipped tests are marked as passed, as otherwise skippe
 For developing on FontForge, it's strongly recommended to use `ccache` and the `Debug` build type:
 
 ```bash
-cmake  -GNinja .. -DCMAKE_CXX_COMPILER_LAUNCHER=ccache -DCMAKE_C_COMPILER_LAUNCHER=ccache -DENABLE_MAINTAINER_TOOLS=1 -DCMAKE_BUILD_TYPE=Debug -DENABLE_DEBUG=1
+cmake  -GNinja .. -DCMAKE_CXX_COMPILER_LAUNCHER=ccache -DCMAKE_C_COMPILER_LAUNCHER=ccache -DENABLE_MAINTAINER_TOOLS=1 -DCMAKE_BUILD_TYPE=Debug
 ```
 
 ## Influencing the detection of libraries
