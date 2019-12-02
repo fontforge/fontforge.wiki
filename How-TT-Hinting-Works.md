@@ -36,7 +36,7 @@ Here are some most popular:
     * Letters are fuzzy at baseline and/or X-height in some sizes! (this problem is visible only in antialiased mode, in medium ppem ranges).
         * Looks like BlueScale in PS Private dictionary should be somewhat larger than default 0.03.
    * Some letters are fuzzy at baseline and/or X-height in some sizes! (this problem is visible only in antialiased mode, in medium ppem ranges; in monochrome rendering, these letters may be vertically offset).
-        * Looks like they're not affected by BlyeValues/OtherBlues. Either they are set wrongly (lesser than overshoots; check in PS Private), or there are no hints controlling overshoots (check these letters).
+        * Looks like they're not affected by BlueValues/OtherBlues. Either they are set wrongly (lesser than overshoots; check in PS Private), or there are no hints controlling overshoots (check these letters).
    * At some sizes, x-heights of, say, regular and bold variants, differ significantly!
         * Looks like FamilyBlues/FamilyOtherBlues in PS Private are not set, or were set incorrectly. FF won't guess these, they must be set manually. It is usually sufficient to copy BlueValues/OtherBlues from most regular font in the family there, but sometimes it's enough. A family zone must overlap with a blue zone that is intended to be adjusted.
 1. Widths of horizontal and vertical stems are inconsistent! (this problem is visible only in monochromatic mode).
