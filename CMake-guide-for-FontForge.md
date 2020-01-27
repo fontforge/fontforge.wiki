@@ -59,6 +59,7 @@ For `BOOL` options that default to true, if it requires a dependency, the build 
 |ENABLE_FREETYPE_DEBUGGER|`PATH` default unset|--enable-freetype-debugger / --with-freetype-source|Enables the freetype debugger. Set this to the path to the FreeType sources. The build system checks the version of the sources against the version that it will build/link against, and will fail if there is a mismatch|
 |REAL_TYPE               |`ENUM` default double|--enable-real                                      |Sets the floating point type used, can be either `double` or `float`. Should probably just be removed and hard-coded to `double`.                                                                                        |
 |THEME                   |`ENUM` default tango|--enable-theme-2012                                |Sets the theme to install, either `tango` or `2012`                                                                                                                                                                      |
+|ENABLE_SANITIZER        |`ENUM` default none|N/A                                                |Enables one of the sanitizers (e.g. ASan/UBSan, see also [here](https://clang.llvm.org/docs/AddressSanitizer.html)). Must be one of `none`, `address`, `leak`, `thread`, `undefined` or `memory`).|
 
 CMake provides more built-in options that can influence other characteristics of the build. Refer to the CMake documentation for further details.
 
