@@ -1,3 +1,7 @@
+### Note: This page is far out of date now
+
+Try following the [CMake instructions](https://github.com/fontforge/fontforge/wiki/CMake-guide-for-FontForge) as a starting point.  
+
 ### Introduction
 Here we assume you are starting out with a completely new Cygwin installation, and then want to build FontForge within that new Cygwin environment.  You will need to follow all the steps below.
 
