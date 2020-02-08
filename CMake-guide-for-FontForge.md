@@ -103,6 +103,12 @@ For developing on FontForge, it's strongly recommended to use `ccache` and the `
 cmake  -GNinja .. -DCMAKE_CXX_COMPILER_LAUNCHER=ccache -DCMAKE_C_COMPILER_LAUNCHER=ccache -DENABLE_MAINTAINER_TOOLS=1 -DCMAKE_BUILD_TYPE=Debug
 ```
 
+To compile for profiling (`gprof`) try adding the flags 
+
+```
+-DCMAKE_C_FLAGS=-pg -DCMAKE_EXE_LINKER_FLAGS=-pg -DCMAKE_SHARED_LINKER_FLAGS=-pg
+```
+
 ## Influencing the detection of libraries
 
 There are a number of methods to influence what libraries CMake will detect. How this is done varies from dependency to dependency, but in general:
