@@ -38,6 +38,8 @@ How you link internal references depends - you may create explicit
 :envvar:`ENVIRONMENT_VARIABLES`, :ff:func:`functions <Open()>`,
 and :py:meth:`methods <fontforge.font()>` - plus many more.
 
+Inline math is written like this :math:`x^2`. It is rendered by mathjax,
+
 Inline images are defined like so |my-image| - they are done through
 substitutions. Define your substitutions close to where it's used. [#f1]_
 
@@ -79,6 +81,10 @@ If you have a paragraph of text, you may shorthand it, like so: ::
    :highlight: py
 
    You may also explicitly declare a code block and the highlighting used
+
+.. math::
+
+   x = a + b \frac{t - t_1}{t_2 - t_1}
 
 ```
 
