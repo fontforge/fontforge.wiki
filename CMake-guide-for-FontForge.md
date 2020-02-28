@@ -29,6 +29,12 @@ There are a number of configuration options that influence the build. These are 
 
 For `BOOL` options that default to true, if it requires a dependency, the build will fail if that dependency is not found. `AUTO` options are tri-state Boolean values. They are often used for dependencies where it is not a hard-failure if they are not found.
 
+libuninameslist is generally required for correct operation. If you do not have root access on the system, you can build it in a separate directory and then link against it in place.
+
+```
+cmake -DCMAKE_PREFIX_PATH=/path/to/libuninameslist/.libs -DLibuninameslist_INCLUDE_DIRS=/path/to/libuninameslist -DFONTFORGE_INSTALL_PREFIX=/usr/local ..
+```
+
 <details><summary>Click to expand</summary>
 
 |CMake build option      |Type               |autotools equivalent                             |Notes                                                                                                                                                                                                                    |
