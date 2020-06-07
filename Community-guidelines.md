@@ -35,7 +35,7 @@ There are several reasons:
 * we can't close "sub-issues" from within PRs, and it's hard to refer to them;
 * they make it harder to track what needs doing, the primary purpose of a tracker.
 
-The exception are "new release" issues, which are usually pinned. That's because those have a timeframe for closure, and are useful for figuring out what remains in a release. There's also only ever either zero or one open at a time.
+The exception is "new release" issues, which are usually pinned. That's because those have a timeframe for closure, and are useful for figuring out what remains in a release. There's also only ever either zero or one open at a time.
 
 If one of these issues is closed, it's nothing personal, and isn't a rejection of your criticisms or requests. Please reopen all of the sub-issues that remain unsolved and relevant as new self-contained issues.
 
@@ -62,7 +62,7 @@ For rapid communication among developers and users. @ctrlcctrlv always idles her
 ### G3C: Microblogging<a name="G3C"/>
 Currently we only "microblog" via Twitter, but this could change; we may consider opening a GNU Social channel and microblogging from both, for example.
 
-As many people use Twitter, it is a good place to keep the community updated of development and happenings in our community. Therefore, we have an official Twitter account, [@FontForge](https://twitter.com/fontforge). Its primary purpose is announcing new commits, and new serious bugs users should immediately be aware of.
+As many people use Twitter, it is a good place to keep the community updated on development and happenings in our community. Therefore, we have an official Twitter account, [@FontForge](https://twitter.com/fontforge). Its primary purpose is announcing new commits, and new serious bugs users should immediately be aware of.
 
 This account isn't any one person's, it's the community's. All developers are welcome to link blog posts they write about FontForge internals or font formats on it, for example.
 
@@ -77,7 +77,7 @@ While we value all bug reports, we advise against filing most types of security 
 
 Untrusted input issues, in particular, are advised against. If you insist, such an issue should be tagged as `�unțrușted inꝑüt�`.
 
-FontForge **SHOULD NOT, EVER** receive untrusted input. Most users only use it to edit their own fonts and sometimes popular open source fonts. Even if we fix all the issues findable with automated tools, there are many, many memory bugs in FontForge.
+FontForge **SHOULD NOT, EVER** receive untrusted input. Most users only use it to edit their own fonts and sometimes popular open-source fonts. Even if we fix all the issues findable with automated tools, there are many, many memory bugs in FontForge.
 
 Some websites might be using it that way, they are using it wrong and should either (a) stop, or (b) run it in a sandbox, and recreate the sandbox with each invocation.
 
@@ -91,7 +91,7 @@ As Skef Iterum [explained](https://github.com/fontforge/fontforge/issues/4084#is
 >
 > Without some connection like this a segfault is "just a segfault" -- it doesn't present a security risk. A user gains nothing by tricking FontForge (for example) into executing carefully constructed instructions because FontForge doesn't run with elevated privileges. And FontForge does present any network interfaces (at least since the collaboration system was removed). 
 >
-> So any viable vulnerabilities would have be in the form of a carefully constructed font file, which would exploit a buffer overflow or wild pointer to do something when loaded. This scenario is *possible* but *very improbable*. The main problem facing the hacker is that FontForge users tend to either develop their own fonts or open specific existing fonts for reasons very specific to them. The other problem is that FontForge is cross-platform and the file would have to be constructed to work on the specific OS of the targeted user. 
+> So any viable vulnerabilities would have to be in the form of a carefully constructed font file, which would exploit a buffer overflow or wild pointer to do something when loaded. This scenario is *possible* but *very improbable*. The main problem facing the hacker is that FontForge users tend to either develop their own fonts or open specific existing fonts for reasons very specific to them. The other problem is that FontForge is cross-platform and the file would have to be constructed to work on the specific OS of the targeted user. 
 
 It is not a goal of the project to assure users that they can open any file and nothing bad will happen.
 
