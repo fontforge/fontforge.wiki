@@ -40,6 +40,8 @@ There are several reasons:
 
 The exception are "new release" issues, which are usually pinned. That's because those have a timeframe for closure, and are useful for figuring out what remains in a release. There's also only ever either zero or one open at a time.
 
+If one of these issues is closed, it's nothing personal, and isn't a rejection of your criticisms or requests. Please reopen all of the sub-issues that remain unsolved and relevant as new self-contained issues.
+
 ## G3: Purpose of our social channels
 
 ### G3A: Mailing lists:
