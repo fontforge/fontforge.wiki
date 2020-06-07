@@ -30,7 +30,7 @@ Our tracker is not a forum, it is not a social network, and it is not a place to
 
 ### G2A: Wish lists
 
-We have moved away from issues like [&numero;2055](https://github.com/fontforge/fontforge/issues/2055) that are just large wish lists; wish lists and observations of use by new users should go on the mailing list now. Previously our tracker was used as a forum, so some of these might still be open, (if you see one, and can't close it yourself, ask for it to be closed please,) but we don't use it that way anymore.
+We have moved away from issues like [&numero;2055](https://github.com/fontforge/fontforge/issues/2055) that are just large wish lists; wish lists and observations of use by new users should go on the mailing list now, or be opened as separate issues. Previously our tracker was used as a forum, so some of these might still be open, (if you see one, and can't close it yourself, ask for it to be closed please,) but we don't use it that way anymore.
 
 There are several reasons: 
 
