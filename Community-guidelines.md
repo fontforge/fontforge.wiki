@@ -1,0 +1,100 @@
+[In the spirit of Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:Policies_and_guidelines#Role), these are _guidelines_ and not _hard, immovable policies_. They are written in an attempt to best summarize the _consensus_ of the FontForge development community, they are not rules. If one of these guidelines prevents you from improving FontForge, [ignore it](https://en.wikipedia.org/wiki/WP:IAR), but don't be reckless, and remember that at least one person thought that they reflected consensus at one time.
+
+The original author of this document was Fredrick Brennan (@ctrlcctrlv), so it may be unintentionally biased towards his understanding of consensus. Feel free to open issues against this document, or [be bold](https://en.wikipedia.org/wiki/WP:BOLD) and edit it yourself.
+
+New guidelines should be added to the bottom. If a guideline loses consensus and there's no logical alternative thing that should go there now, it should be removed, but guidelines below it should not be renumbered as they will be referred to by number.
+
+# Community guidelines
+
+## G1: Code of Conduct (CoC)
+
+The FontForge project has no Code of Conduct, and is unlikely to ever do. We discussed this in depth in [&numero;2765](https://github.com/fontforge/fontforge/issues/2765). To summarize our reasons against adopting one:
+
+* CoCs are, rightly or wrongly, seen as not politically neutral;
+* A codified CoC is overly bureaucratic;
+* Many of the definitions in CoCs are cultural;
+* For at least the Contributor Covenant, we'd need to change our ill-defined governance structure, which doesn't suit us.
+
+That is not to say that this is a free-for-all. Community members are expected at all times:
+
+* to be respectful of each other;
+* to avoid personal attacks;
+* to avoid engaging in any other "[conduct which could reasonably be considered inappropriate in a professional setting](https://github.com/fontforge/fontforge/issues/2765#issuecomment-513531316)";
+* to be inclusive of developers from all backgrounds.
+
+## G2: Purpose of our tracker
+
+Our bug tracker has a _limited_, but important purpose. It is to track bug reports and feature requests. An issue does not need to be closed if a workaround is found unless the workaround is sufficient to solve the issue.
+
+Our tracker is not a forum, it is not a social network, and it is not a place to announce your projects. All of these things should happen at either our user mailing list (fontforge-users@lists.sourceforge.net) or our IRC channel (#fontforge at irc.freenode.net).
+
+### G2B: Wish lists
+
+We have moved away from issues like [&numero;2055](https://github.com/fontforge/fontforge/issues/2055) that are just large wish lists; wish lists and observations of use by new users should go on the mailing list now. Previously our tracker was used as a forum, so some of these might still be open, (if you see one, and can't close it yourself, ask for it to be closed please,) but we don't use it that way anymore.
+
+There are several reasons: 
+
+* most importantly, they seemingly never get closed;
+* we can't close "sub-issues" from within PRs, and it's hard to refer to them;
+* they make it harder to track what needs doing, the primary purpose of a tracker.
+
+The exception are "new release" issues, which are usually pinned. That's because those have a timeframe for closure, and are useful for figuring out what remains in a release. There's also only ever either zero or one open at a time.
+
+## G3: Purpose of our social channels
+
+### G3A: Mailing lists:
+
+Currently via SourceForge, `lists.sourceforge.net`:
+
+**fontforge-announce**: Where new releases are announced.
+**fontforge-devel**: For asking development questions, like "what is most needed?" and "how do I make a new window with GDraw?"
+**fontforge-users**: For asking questions about using FontForge, sharing your new fonts, _et cetera_.
+**fontforge-testcases**: _Defunct._ Should not receive new messages.
+
+### G3B: IRC
+
+Currently `irc.freenode.net #fontforge`.
+
+For rapid communication among developers and users. @ctrlcctrlv always idles here, but doesn't always reply quickly. Please don't ask whether you may ask a question, just ask it, and please be ready to wait possibly 12 hours or longer for a reply. It may be wise to email the mailing list if a reply is not forthcoming, and link it in IRC, or mail the list first then link it in IRC.
+
+# Development guidelines
+
+## D1: Security and untrusted input
+
+While we value all bug reports, we advise against filing most types of security issues. The exception would be, if somehow, for example, something done outside of FontForge, e.g. in Firefox, can cause arbitrary code execution in FontForge, and this is somehow FontForge's fault and not the OS's or Firefox's. (In this case, you should contact Frank Trampe privately first, and if he does not reply in a reasonable timeframe, other recent committers.)
+
+Untrusted input issues, in particular, are advised against. If you insist, such an issue should be tagged as `�unțrușted inꝑüt�`.
+
+FontForge **SHOULD NOT, EVER** receive untrusted input. Most users only use it to edit their own fonts and sometimes popular open source fonts. Even if we fix all the issues findable with automated tools, there are many, many memory bugs in FontForge.
+
+Some websites might be using it that way, they are using it wrong and should either (a) stop, or (b) run it in a sandbox, and recreate the sandbox with each invocation.
+
+As Skef Iterum [explained](https://github.com/fontforge/fontforge/issues/4084#issuecomment-570923087):
+
+> The primary three ways that software systems present security vulnerabilities, given problems like those reported in those issues (buffer overflows, wild pointers, etc.) are:
+>
+> 1. They take "untrusted" inputs of one sort or another, usually over a network. Those inputs can be carefully constructed to exploit the wild pointer or buffer overflow. 
+> 2. The program is itself available over the network in some way, like a mail transport agent, and nefarious people can interact with it directly. 
+> 3. The program executes with "elevated privileges", and can be manipulated by a user without those privileges in order to gain them. 
+>
+> Without some connection like this a segfault is "just a segfault" -- it doesn't present a security risk. A user gains nothing by tricking FontForge (for example) into executing carefully constructed instructions because FontForge doesn't run with elevated privileges. And FontForge does present any network interfaces (at least since the collaboration system was removed). 
+>
+> So any viable vulnerabilities would have be in the form of a carefully constructed font file, which would exploit a buffer overflow or wild pointer to do something when loaded. This scenario is *possible* but *very improbable*. The main problem facing the hacker is that FontForge users tend to either develop their own fonts or open specific existing fonts for reasons very specific to them. The other problem is that FontForge is cross-platform and the file would have to be constructed to work on the specific OS of the targeted user. 
+
+It is not a goal of the project to assure users that they can open any file and nothing bad will happen.
+
+## D2: Python is king
+
+FontForge includes two scripting capabilities: first, via a [legacy scripting language](https://fontforge.org/docs/scripting/scripting.html) created by George Williams, FontForge's original author, called internally `ff`. The other is Python 3.
+
+We recommend no new scripts in the legacy language be written. FontForge's Python API is always to be used for new scripts.
+
+It is allowed, as of at least [PR &numero;4154](https://github.com/fontforge/fontforge/pull/4154), to implement a feature in the Python API and not backport it to the legacy language.
+
+There are no plans to remove the legacy language, and we of course still accept pull requests fixing issues in it and bringing it up to parity with Python. However, a request to add a feature to it that's *not* in Python must add it to Python.
+
+## D3: Our history matters
+
+FontForge is *old*. It began as PfaEdit on 7 November 2000. Some parts of the codebase are unchanged from that time. Breaking changes which could affect users, therefore, need more consensus than in other projects. The longer something has been a certain way, the more consensus we need. That's not to say that subsequent versions of FontForge must produce binary-equal fonts, but if we're going to remove a feature, we need a very good reason to and a lot of advance notice.
+
+It is our hope that if people are still around, and those people want to edit fonts on computers, they will be using FontForge in 2040, 2100, *et cetera*. We've made it the first 20 years!
