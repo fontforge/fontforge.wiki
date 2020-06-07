@@ -42,7 +42,7 @@ If one of these issues is closed, it's nothing personal, and isn't a rejection o
 
 ## G3: Purpose of our social channels<a name="G3"/>
 
-### G3A: Mailing lists:<a name="G3A"/>
+### G3A: Mailing lists<a name="G3A"/>
 Currently via SourceForge, `lists.sourceforge.net`:
 
 **fontforge-announce**: Where new releases are announced.
