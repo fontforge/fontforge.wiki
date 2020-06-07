@@ -118,3 +118,10 @@ It is our hope that if people are still around, and those people want to edit fo
 
 ## D4: The GUI matters<a name="D4"/>
 It is tempting to add features to the Python API and nowhere else, but this should not be done. As established in [PR &numero;4320](https://github.com/fontforge/fontforge/pull/4320#issuecomment-624160520), the GUI is not second class, and where it makes sense to do so, it should have all of the features of the Python API. 
+
+## D5: SFD is not intended for external consumption<a name="D5"/>
+It is not a bug in FontForge if an external program, free or proprietary, has trouble with some SFD file FontForge itself doesn't have trouble with. [&numero;4339](https://github.com/fontforge/fontforge/issues/4339), therefore, is not generally fixable other than by improving the error message.
+
+When we make changes to the SFD format, we only think about ourselves, and not external programs which are, at their own risk, using our internal format.
+
+If you need some SFD-only data, the right way to get it is through implementing, or making a new, [UFO format extension](http://unifiedfontobject.org/versions/ufo3/glyphs/glif/#lib).
