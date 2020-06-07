@@ -101,6 +101,11 @@ It is allowed, as of at least [PR &numero;4154](https://github.com/fontforge/fon
 There are no plans to remove the legacy language, and we of course still accept pull requests fixing issues in it and bringing it up to parity with Python. However, a request to add a feature to it that's *not* in Python *must* add it to Python as well to be accepted.
 
 ## D3: Our history matters<a name="D3"/>
+<p align="center"><figure class="image">
+  <a href="https://pbs.twimg.com/media/EVhrezqUcAAknPM?format=png&name=900x900"><img src="https://pbs.twimg.com/media/EVhrezqUcAAknPM?format=png&name=900x900" width="350"></a><br/>
+  <figcaption><sup>How FontForge (PfaEdit) looked as of 2 November 2001</sup></figcaption> <!-- <small> doesn't work -->
+</figure></p>
+
 FontForge is *old*. It began as PfaEdit on 7 November 2000. Some parts of the codebase are unchanged from that time. Breaking changes which could affect users, therefore, need more consensus than in other projects. The longer something has been a certain way, the more consensus we need. That's not to say that subsequent versions of FontForge must produce binary-equal fonts, but if we're going to remove a feature, we need a very good reason to and a lot of advance notice.
 
 It is our hope that if people are still around, and those people want to edit fonts on computers, they will be using FontForge in 2040, 2100, *et cetera*. We've made it the first 20 years!
