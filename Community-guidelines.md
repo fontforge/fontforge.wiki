@@ -59,6 +59,18 @@ Currently `irc.freenode.net #fontforge`.
 
 For rapid communication among developers and users. @ctrlcctrlv always idles here, but doesn't always reply quickly. Please don't ask whether you may ask a question, just ask it, and please be ready to wait possibly 12 hours or longer for a reply. It may be wise to email the mailing list if a reply is not forthcoming, and link it in IRC, or mail the list first then link it in IRC.
 
+### G3C: Microblogging
+
+Currently we only "microblog" via Twitter, but this could change; we may consider opening a GNU Social channel and microblogging from both, for example.
+
+As many people use Twitter, it is a good place to keep the community updated of development and happenings in our community. Therefore, we have an official Twitter account, [@FontForge](https://twitter.com/fontforge). Its primary purpose is announcing new commits, and new serious bugs users should immediately be aware of.
+
+This account isn't any one person's, it's the community's. All developers are welcome to link blog posts they write about FontForge internals or font formats on it, for example.
+
+Users are invited to follow, and to tweet their work at the account, which will almost always be retweeted. (If that doesn't happen, feel free to direct message a reminder to the account.)
+
+The main person who tweets on this account is Fredrick Brennan (@ctrlcctrlv), but more than one developer has the password. 
+
 # Development guidelines
 
 ## D1: Security and untrusted input
