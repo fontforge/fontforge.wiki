@@ -2,12 +2,11 @@
 
 The original author of this document was Fredrick Brennan (@ctrlcctrlv), so it may be unintentionally biased towards his understanding of consensus. Feel free to open issues against this document, or [be bold](https://en.wikipedia.org/wiki/WP:BOLD) and edit it yourself.
 
-New guidelines should be added to the bottom. If a guideline loses consensus and there's no logical alternative thing that should go there now, it should be removed, but guidelines below it should not be renumbered as they will be referred to by number.
+New guidelines should be added to the bottom. If a guideline loses consensus and there's no logical alternative thing that should go there now, it should be removed, but guidelines below it should not be renumbered as they will be referred to by number. It might be better to strike guidelines which have fallen out of fashion, ~~like this~~.
 
 # Community guidelines
 
-## G1: Code of Conduct (CoC)
-
+## G1: Code of Conduct (CoC)<a name="G1"/>
 The FontForge project has no Code of Conduct, and is unlikely to ever do. We discussed this in depth in [&numero;2765](https://github.com/fontforge/fontforge/issues/2765). To summarize our reasons against adopting one:
 
 * CoCs are, rightly or wrongly, seen as not politically neutral;
@@ -22,14 +21,12 @@ That is not to say that this is a free-for-all. Community members are expected a
 * to avoid engaging in any other "[conduct which could reasonably be considered inappropriate in a professional setting](https://github.com/fontforge/fontforge/issues/2765#issuecomment-513531316)";
 * to be inclusive of developers from all backgrounds.
 
-## G2: Purpose of our tracker
-
+## G2: Purpose of our tracker<a name="G2"/>
 Our bug tracker has a _limited_, but important purpose. It is to track bug reports and feature requests. An issue does not need to be closed if a workaround is found unless the workaround is sufficient to solve the issue.
 
 Our tracker is not a forum, it is not a social network, and it is not a place to announce your projects. All of these things should happen at either our user mailing list (fontforge-users@lists.sourceforge.net) or our IRC channel (#fontforge at irc.freenode.net).
 
-### G2A: Wish lists
-
+### G2A: Wish lists<a name="G2A"/>
 We have moved away from issues like [&numero;2055](https://github.com/fontforge/fontforge/issues/2055) that are just large wish lists; wish lists and observations of use by new users should go on the mailing list now, or be opened as separate issues. Previously our tracker was used as a forum, so some of these might still be open, (if you see one, and can't close it yourself, ask for it to be closed please,) but we don't use it that way anymore.
 
 There are several reasons: 
@@ -42,10 +39,10 @@ The exception are "new release" issues, which are usually pinned. That's because
 
 If one of these issues is closed, it's nothing personal, and isn't a rejection of your criticisms or requests. Please reopen all of the sub-issues that remain unsolved and relevant as new self-contained issues.
 
-## G3: Purpose of our social channels
 
-### G3A: Mailing lists:
+## G3: Purpose of our social channels<a name="G3"/>
 
+### G3A: Mailing lists:<a name="G3A"/>
 Currently via SourceForge, `lists.sourceforge.net`:
 
 **fontforge-announce**: Where new releases are announced.
@@ -53,14 +50,12 @@ Currently via SourceForge, `lists.sourceforge.net`:
 **fontforge-users**: For asking questions about using FontForge, sharing your new fonts, _et cetera_.
 **fontforge-testcases**: _Defunct._ Should not receive new messages.
 
-### G3B: IRC
-
+### G3B: IRC<a name="G3B"/>
 Currently `irc.freenode.net #fontforge`.
 
 For rapid communication among developers and users. @ctrlcctrlv always idles here, but doesn't always reply quickly. Please don't ask whether you may ask a question, just ask it, and please be ready to wait possibly 12 hours or longer for a reply. It may be wise to email the mailing list if a reply is not forthcoming, and link it in IRC, or mail the list first then link it in IRC.
 
-### G3C: Microblogging
-
+### G3C: Microblogging<a name="G3C"/>
 Currently we only "microblog" via Twitter, but this could change; we may consider opening a GNU Social channel and microblogging from both, for example.
 
 As many people use Twitter, it is a good place to keep the community updated of development and happenings in our community. Therefore, we have an official Twitter account, [@FontForge](https://twitter.com/fontforge). Its primary purpose is announcing new commits, and new serious bugs users should immediately be aware of.
@@ -73,8 +68,7 @@ The main person who tweets on this account is Fredrick Brennan (@ctrlcctrlv), bu
 
 # Development guidelines
 
-## D1: Security and untrusted input
-
+## D1: Security and untrusted input<a name="D1"/>
 While we value all bug reports, we advise against filing most types of security issues. The exception would be, if somehow, for example, something done outside of FontForge, e.g. in Firefox, can cause arbitrary code execution in FontForge, and this is somehow FontForge's fault and not the OS's or Firefox's. (In this case, you should contact Frank Trampe privately first, and if he does not reply in a reasonable timeframe, other recent committers.)
 
 Untrusted input issues, in particular, are advised against. If you insist, such an issue should be tagged as `�unțrușted inꝑüt�`.
@@ -97,18 +91,21 @@ As Skef Iterum [explained](https://github.com/fontforge/fontforge/issues/4084#is
 
 It is not a goal of the project to assure users that they can open any file and nothing bad will happen.
 
-## D2: Python is king
-
+## D2: Python is king<a name="D2"/>
 FontForge includes two scripting capabilities: first, via a [legacy scripting language](https://fontforge.org/docs/scripting/scripting.html) created by George Williams, FontForge's original author, called internally `ff`. The other is Python 3.
 
 We recommend no new scripts in the legacy language be written. FontForge's Python API is always to be used for new scripts.
 
 It is allowed, as of at least [PR &numero;4154](https://github.com/fontforge/fontforge/pull/4154), to implement a feature in the Python API and not backport it to the legacy language.
 
-There are no plans to remove the legacy language, and we of course still accept pull requests fixing issues in it and bringing it up to parity with Python. However, a request to add a feature to it that's *not* in Python must add it to Python.
+There are no plans to remove the legacy language, and we of course still accept pull requests fixing issues in it and bringing it up to parity with Python. However, a request to add a feature to it that's *not* in Python *must* add it to Python as well to be accepted.
 
-## D3: Our history matters
-
+## D3: Our history matters<a name="D3"/>
 FontForge is *old*. It began as PfaEdit on 7 November 2000. Some parts of the codebase are unchanged from that time. Breaking changes which could affect users, therefore, need more consensus than in other projects. The longer something has been a certain way, the more consensus we need. That's not to say that subsequent versions of FontForge must produce binary-equal fonts, but if we're going to remove a feature, we need a very good reason to and a lot of advance notice.
 
 It is our hope that if people are still around, and those people want to edit fonts on computers, they will be using FontForge in 2040, 2100, *et cetera*. We've made it the first 20 years!
+
+## D4: The GUI matters<a name="D4"/>
+It is tempting to add features to the Python API and nowhere else, but this should not be done. As established in [PR &numero;4320](https://github.com/fontforge/fontforge/pull/4320#issuecomment-624160520), the GUI is not second class, and where it makes sense to do so, it should have all of the features of the Python API. 
+
+Of course, everything possible in the GUI should also be possible in Python, [it's king](#D2) after all! 
