@@ -45,10 +45,14 @@ If one of these issues is closed, it's nothing personal, and isn't a rejection o
 ### G3A: Mailing lists<a name="G3A"/>
 Currently via SourceForge, `lists.sourceforge.net`:
 
-**fontforge-announce**: Where new releases are announced.
-**fontforge-devel**: For asking development questions, like "what is most needed?" and "how do I make a new window with GDraw?"
-**fontforge-users**: For asking questions about using FontForge, sharing your new fonts, _et cetera_.
-**fontforge-testcases**: _Defunct._ Should not receive new messages.
+| List name                | Description                                                                                                  |
+|--------------------------|--------------------------------------------------------------------------------------------------------------|
+| **fontforge-announce**   | Where new releases are announced.                                                                            |
+| **fontforge-devel**      | For asking development questions, like "what is most needed?" and "how do I make a new window with GDraw?"   |
+| **fontforge-users**      | For asking questions about using FontForge, sharing your new fonts, _et cetera_.                             |
+| **fontforge-testcases*** | _Defunct._ Should not receive new messages.                                                                  |
+
+\* Test cases should just be posted to the relevant issue on the tracker now instead.
 
 ### G3B: IRC<a name="G3B"/>
 Currently `irc.freenode.net #fontforge`.
