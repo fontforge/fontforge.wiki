@@ -4,8 +4,8 @@ By posting to this wiki, you grant the FontForge community the right to distribu
 
 ## Important pages
 
-* [Community guidelines](../Community-guidelines)
-* [CMake guide for FontForge](../CMake-guide-for-FontForge)
+* [Community guidelines](./Community-guidelines)
+* [CMake guide for FontForge](./CMake-guide-for-FontForge)
 
 ## Status
 
