@@ -104,6 +104,8 @@ It is allowed, as of at least [PR &numero;4154](https://github.com/fontforge/fon
 
 There are no plans to remove the legacy language, and we of course still accept pull requests fixing issues in it and bringing it up to parity with Python. However, a request to add a feature to it that's *not* in Python *must* add it to Python as well to be accepted.
 
+Everything possible in the GUI, within reason, should also be possible in Python, so it's also usually not acceptable to add a feature _only_ to the GUI.
+
 ## D3: Our history matters<a name="D3"/>
 <p align="center"><figure class="image">
   <a href="https://pbs.twimg.com/media/EVhrezqUcAAknPM?format=png&name=900x900"><img src="https://pbs.twimg.com/media/EVhrezqUcAAknPM?format=png&name=900x900" width="350"></a><br/>
@@ -116,5 +118,3 @@ It is our hope that if people are still around, and those people want to edit fo
 
 ## D4: The GUI matters<a name="D4"/>
 It is tempting to add features to the Python API and nowhere else, but this should not be done. As established in [PR &numero;4320](https://github.com/fontforge/fontforge/pull/4320#issuecomment-624160520), the GUI is not second class, and where it makes sense to do so, it should have all of the features of the Python API. 
-
-Of course, everything possible in the GUI should also be possible in Python, [it's king](#D2) after all! 
