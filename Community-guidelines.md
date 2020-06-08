@@ -11,7 +11,7 @@ The FontForge project has no Code of Conduct, and is unlikely to ever do. We dis
 
 * CoCs are, rightly or wrongly, seen as not politically neutral;
 * a codified CoC is overly bureaucratic;
-* many of the definitions in CoCs are cultural;
+* many of the words used in CoCs are ill defined (people of different cultures may disagree on what is polite, for example);
 * and, for at least the Contributor Covenant, we'd need to change our ill-defined governance structure, which doesn't suit us.
 
 ### G1A: Standards of behavior<a name="G1A"/>
