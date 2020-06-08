@@ -4,7 +4,7 @@ The original author of this document was Fredrick Brennan (@ctrlcctrlv), so it m
 
 New guidelines should be added to the bottom. If a guideline loses consensus and there's no logical alternative thing that should go there now, it should be removed, but guidelines below it should not be renumbered as they will be referred to by number. It might be better to strike guidelines which have fallen out of fashion, ~~like this~~.
 
-# Community guidelines
+# Community guidelines<a name="G"/>
 
 ## G1: Code of Conduct (CoC)<a name="G1"/>
 The FontForge project has no Code of Conduct, and is unlikely to ever do. We discussed this in depth in [&numero;2765](https://github.com/fontforge/fontforge/issues/2765). To summarize our reasons against adopting one:
@@ -72,7 +72,9 @@ Users are invited to follow, and to tweet their work at the account, which will 
 
 The main person who tweets on this account is Fredrick Brennan (@ctrlcctrlv), but more than one developer has the password. 
 
-# Development guidelines
+# Development guidelines<a name="D"/>
+
+See also: [`CONTRIBUTING.md`](https://github.com/fontforge/fontforge/blob/master/CONTRIBUTING.md)
 
 ## D1: Security and untrusted input<a name="D1"/>
 While we value all bug reports, we advise against filing most types of security issues. The exception would be, if somehow, for example, something done outside of FontForge, e.g. in Firefox, can cause arbitrary code execution in FontForge, and this is somehow FontForge's fault and not the OS's or Firefox's. (In this case, you should contact Frank Trampe privately first, and if he does not reply in a reasonable timeframe, other recent committers.)
