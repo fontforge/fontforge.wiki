@@ -10,17 +10,18 @@ New guidelines should be added to the bottom. If a guideline loses consensus and
 The FontForge project has no Code of Conduct, and is unlikely to ever do. We discussed this in depth in [&numero;2765](https://github.com/fontforge/fontforge/issues/2765). To summarize our reasons against adopting one:
 
 * CoCs are, rightly or wrongly, seen as not politically neutral;
-* A codified CoC is overly bureaucratic;
-* Many of the definitions in CoCs are cultural;
-* For at least the Contributor Covenant, we'd need to change our ill-defined governance structure, which doesn't suit us.
+* a codified CoC is overly bureaucratic;
+* many of the definitions in CoCs are cultural;
+* and, for at least the Contributor Covenant, we'd need to change our ill-defined governance structure, which doesn't suit us.
 
-That is not to say that this is a free-for-all. Community members are expected at all times:
+### G1A: Standards of behavior<a name="G1A"/>
+That is not to say that our community is a free-for-all. Community members are expected at all times:
 
 * to be respectful of each other;
-* to avoid personal attacks;
+* to avoid personal (_ad hominem_) attacks;
 * to avoid engaging in any other "[conduct which could reasonably be considered inappropriate in a professional setting](https://github.com/fontforge/fontforge/issues/2765#issuecomment-513531316)";
 * to first assume others are acting in good faith (with good intentions);
-* to be inclusive of developers from all backgrounds.
+* and, to be inclusive of developers from all backgrounds.
 
 ## G2: Purpose of our tracker<a name="G2"/>
 Our bug tracker has a _limited_, but important purpose. It is to track bug reports and feature requests. An issue does not need to be closed if a workaround is found unless the workaround is sufficient to solve the issue.
