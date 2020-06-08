@@ -19,7 +19,7 @@ That is not to say that this is a free-for-all. Community members are expected a
 * to be respectful of each other;
 * to avoid personal attacks;
 * to avoid engaging in any other "[conduct which could reasonably be considered inappropriate in a professional setting](https://github.com/fontforge/fontforge/issues/2765#issuecomment-513531316)";
-* to always first assume others are acting in good faith (with good intentions);
+* to first assume others are acting in good faith (with good intentions);
 * to be inclusive of developers from all backgrounds.
 
 ## G2: Purpose of our tracker<a name="G2"/>
