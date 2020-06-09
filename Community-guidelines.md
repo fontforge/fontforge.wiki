@@ -1,12 +1,39 @@
+<!-- 
+While it is indeed possible to edit this document by hand, if you will add a new heading, it's probably easier to use this script:
+https://gist.github.com/ctrlcctrlv/74d5c5ac9599f8000394490c1ed45a83
+-->
+
 [In the spirit of Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:Policies_and_guidelines#Role), these are _guidelines_ and not _hard, immovable policies_. They are written in an attempt to best summarize the _consensus_ of the FontForge development community, they are not rules. If one of these guidelines prevents you from improving FontForge, [ignore it](https://en.wikipedia.org/wiki/WP:IAR), but don't be reckless, and remember that at least one person thought that they reflected consensus at one time.
 
 The original author of this document was Fredrick Brennan (@ctrlcctrlv), so it may be unintentionally biased towards his understanding of consensus. Feel free to open issues against this document, or [be bold](https://en.wikipedia.org/wiki/WP:BOLD) and edit it yourself.
 
 New guidelines should be added to the bottom. If a guideline loses consensus and there's no logical alternative thing that should go there now, it should be removed, but guidelines below it should not be renumbered as they will be referred to by number. It might be better to strike guidelines which have fallen out of fashion, ~~like this~~.
 
+# Table of Contents <a name="toc"/><!-- TOCSTART -->
+* <a href="#G">Community guidelines</a>
+  * <a href="#G1">G1: Code of Conduct (CoC)</a>
+    * <a href="#G1A">G1A: Standards of behavior</a>
+  * <a href="#G2">G2: Purpose of our tracker</a>
+    * <a href="#G2A">G2A: Wish lists</a>
+  * <a href="#G3">G3: Purpose of our social channels</a>
+    * <a href="#G3A">G3A: Mailing lists</a>
+    * <a href="#G3B">G3B: IRC</a>
+    * <a href="#G3C">G3C: Microblogging</a>
+* <a href="#D">Development guidelines</a>
+  * <a href="#D1">D1: Security and untrusted input</a>
+  * <a href="#D2">D2: Python is king</a>
+  * <a href="#D3">D3: Our history matters</a>
+  * <a href="#D4">D4: The GUI matters</a>
+  * <a href="#D5">D5: SFD is not intended for external consumption</a>
+  * <a href="#D6">D6: CID-keyed fonts</a>
+<!-- TOCEND -->
+
 # Community guidelines<a name="G"/>
+<sup>[Quick link to section](#G)</sup><!-- QUICKLINK -->
 
 ## G1: Code of Conduct (CoC)<a name="G1"/>
+<sup>[Quick link to section](#G1)</sup><!-- QUICKLINK -->
+
 The FontForge project has no Code of Conduct, and is unlikely to ever do. We discussed this in depth in [&numero;2765](https://github.com/fontforge/fontforge/issues/2765). To summarize our reasons against adopting one:
 
 * CoCs are, rightly or wrongly, seen as not politically neutral;
@@ -15,6 +42,8 @@ The FontForge project has no Code of Conduct, and is unlikely to ever do. We dis
 * and, for at least the Contributor Covenant, we'd need to change our ill-defined governance structure, which doesn't suit us.
 
 ### G1A: Standards of behavior<a name="G1A"/>
+<sup>[Quick link to section](#G1A)</sup><!-- QUICKLINK -->
+
 That is not to say that our community is a free-for-all. Community members are expected at all times:
 
 * to be respectful of each other;
@@ -24,11 +53,15 @@ That is not to say that our community is a free-for-all. Community members are e
 * and, to be inclusive of developers from all backgrounds.
 
 ## G2: Purpose of our tracker<a name="G2"/>
+<sup>[Quick link to section](#G2)</sup><!-- QUICKLINK -->
+
 Our bug tracker has a _limited_, but important purpose. It is to track bug reports and feature requests. An issue does not need to be closed if a workaround is found unless the workaround is sufficient to solve the issue.
 
 Our tracker is not a forum, it is not a social network, and it is not a place to announce your projects. All of these things should happen at either our user mailing list (fontforge-users@lists.sourceforge.net) or our IRC channel (#fontforge at irc.freenode.net).
 
 ### G2A: Wish lists<a name="G2A"/>
+<sup>[Quick link to section](#G2A)</sup><!-- QUICKLINK -->
+
 We have moved away from issues like [&numero;2055](https://github.com/fontforge/fontforge/issues/2055) that are just large wish lists; wish lists and observations of use by new users should go on the mailing list now, or be opened as separate issues. Previously our tracker was used as a forum, so some of these might still be open, (if you see one, and can't close it yourself, ask for it to be closed please,) but we don't use it that way anymore.
 
 There are several reasons: 
@@ -43,8 +76,11 @@ If one of these issues is closed, it's nothing personal, and isn't a rejection o
 
 
 ## G3: Purpose of our social channels<a name="G3"/>
+<sup>[Quick link to section](#G3)</sup><!-- QUICKLINK -->
 
 ### G3A: Mailing lists<a name="G3A"/>
+<sup>[Quick link to section](#G3A)</sup><!-- QUICKLINK -->
+
 Currently via SourceForge, `lists.sourceforge.net`:
 
 | List name                | Description                                                                                                  |
@@ -57,11 +93,15 @@ Currently via SourceForge, `lists.sourceforge.net`:
 \* Test cases should just be posted to the relevant issue on the tracker now instead.
 
 ### G3B: IRC<a name="G3B"/>
+<sup>[Quick link to section](#G3B)</sup><!-- QUICKLINK -->
+
 Currently `irc.freenode.net #fontforge`.
 
 For rapid communication among developers and users. @ctrlcctrlv always idles here, but doesn't always reply quickly. Please don't ask whether you may ask a question, just ask it, and please be ready to wait possibly 12 hours or longer for a reply. It may be wise to email the mailing list if a reply is not forthcoming, and link it in IRC, or mail the list first then link it in IRC.
 
 ### G3C: Microblogging<a name="G3C"/>
+<sup>[Quick link to section](#G3C)</sup><!-- QUICKLINK -->
+
 Currently we only "microblog" via Twitter, but this could change; we may consider opening a GNU Social channel and microblogging from both, for example.
 
 As many people use Twitter, it is a good place to keep the community updated on development and happenings in our community. Therefore, we have an official Twitter account, [@FontForge](https://twitter.com/fontforge). Its primary purpose is announcing new commits, and new serious bugs users should immediately be aware of.
@@ -73,13 +113,16 @@ Users are invited to follow, and to tweet their work at the account, which will 
 The main person who tweets on this account is Fredrick Brennan (@ctrlcctrlv), but more than one developer has the password. 
 
 # Development guidelines<a name="D"/>
+<sup>[Quick link to section](#D)</sup><!-- QUICKLINK -->
 
 See also: [`CONTRIBUTING.md`](https://github.com/fontforge/fontforge/blob/master/CONTRIBUTING.md)
 
 ## D1: Security and untrusted input<a name="D1"/>
+<sup>[Quick link to section](#D1)</sup><!-- QUICKLINK -->
+
 While we value all bug reports, we advise against filing most types of security issues. The exception would be, if somehow, for example, something done outside of FontForge, e.g. in Firefox, can cause arbitrary code execution in FontForge, and this is somehow FontForge's fault and not the OS's or Firefox's. (In this case, you should contact Frank Trampe privately first, and if he does not reply in a reasonable timeframe, other recent committers.)
 
-Untrusted input issues, in particular, are advised against. If you insist, such an issue should be tagged as `�unțrușted inꝑüt�`.
+Untrusted input issues, in particular, are advised against. If you insist, such an issue should be tagged as `∩┐╜un╚¢ru╚Öted inΩ¥æ├╝t∩┐╜`.
 
 FontForge **SHOULD NOT, EVER** receive untrusted input. Most users only use it to edit their own fonts and sometimes popular open-source fonts. Even if we fix all the issues findable with automated tools, there are many, many memory bugs in FontForge.
 
@@ -100,6 +143,8 @@ As Skef Iterum [explained](https://github.com/fontforge/fontforge/issues/4084#is
 It is not a goal of the project to assure users that they can open any file and nothing bad will happen.
 
 ## D2: Python is king<a name="D2"/>
+<sup>[Quick link to section](#D2)</sup><!-- QUICKLINK -->
+
 FontForge includes two scripting capabilities: first, via a [legacy scripting language](https://fontforge.org/docs/scripting/scripting.html) created by George Williams, FontForge's original author, called internally `ff`. The other is Python 3.
 
 We recommend no new scripts in the legacy language be written. FontForge's Python API is always to be used for new scripts.
@@ -111,6 +156,7 @@ There are no plans to remove the legacy language, and we of course still accept 
 Everything possible in the GUI, within reason, should also be possible in Python, so it's also usually not acceptable to add a feature _only_ to the GUI.
 
 ## D3: Our history matters<a name="D3"/>
+<sup>[Quick link to section](#D3)</sup><!-- QUICKLINK -->
 <p align="center"><figure class="image">
   <a href="https://pbs.twimg.com/media/EVhrezqUcAAknPM?format=png&name=900x900"><img src="https://pbs.twimg.com/media/EVhrezqUcAAknPM?format=png&name=900x900" width="350"></a><br/>
   <figcaption><sup>How FontForge (PfaEdit) looked as of 2 November 2001</sup></figcaption> <!-- <small> doesn't work -->
@@ -121,11 +167,22 @@ FontForge is *old*. It began as PfaEdit on 7 November 2000. Some parts of the co
 It is our hope that if people are still around, and those people want to edit fonts on computers, they will be using FontForge in 2040, 2100, *et cetera*. We've made it the first 20 years!
 
 ## D4: The GUI matters<a name="D4"/>
+<sup>[Quick link to section](#D4)</sup><!-- QUICKLINK -->
+
 It is tempting to add features to the Python API and nowhere else, but this should not be done. As established in [PR &numero;4320](https://github.com/fontforge/fontforge/pull/4320#issuecomment-624160520), the GUI is not second class, and where it makes sense to do so, it should have all of the features of the Python API. 
 
 ## D5: SFD is not intended for external consumption<a name="D5"/>
+<sup>[Quick link to section](#D5)</sup><!-- QUICKLINK -->
+
 It is not a bug in FontForge if an external program, free or proprietary, has trouble with some SFD file FontForge itself doesn't have trouble with. [&numero;4339](https://github.com/fontforge/fontforge/issues/4339), therefore, is not generally fixable other than by improving the error message.
 
 When we make changes to the SFD format, we only think about ourselves, and not external programs which are, at their own risk, using our internal format.
 
 If you need some SFD-only data, the right way to get it is through implementing, or making a new, [UFO format extension](http://unifiedfontobject.org/versions/ufo3/glyphs/glif/#lib).
+
+## D6: CID-keyed fonts<a name="D6"/>
+<sup>[Quick link to section](#D6)</sup><!-- QUICKLINK -->
+
+CID-keyed fonts are a legacy font format, _including_ so-called "SFNT-wrapped" CID-keyed fonts. Of course, we still will merge code that fixes them, but making new ones especially is not a development priority.
+
+To use a CID-keyed font as the base of a new font, you should flatten it first. See [&numero;3955](https://github.com/fontforge/fontforge/pull/3955#issuecomment-640979727) for more information.
