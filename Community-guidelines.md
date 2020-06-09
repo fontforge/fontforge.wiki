@@ -122,7 +122,7 @@ See also: [`CONTRIBUTING.md`](https://github.com/fontforge/fontforge/blob/master
 
 While we value all bug reports, we advise against filing most types of security issues. The exception would be, if somehow, for example, something done outside of FontForge, e.g. in Firefox, can cause arbitrary code execution in FontForge, and this is somehow FontForge's fault and not the OS's or Firefox's. (In this case, you should contact Frank Trampe privately first, and if he does not reply in a reasonable timeframe, other recent committers.)
 
-Untrusted input issues, in particular, are advised against. If you insist, such an issue should be tagged as `∩┐╜un╚¢ru╚Öted inΩ¥æ├╝t∩┐╜`.
+Untrusted input issues, in particular, are advised against. If you insist, such an issue should be tagged as `�unțrușted inꝑüt�`.
 
 FontForge **SHOULD NOT, EVER** receive untrusted input. Most users only use it to edit their own fonts and sometimes popular open-source fonts. Even if we fix all the issues findable with automated tools, there are many, many memory bugs in FontForge.
 
@@ -183,6 +183,6 @@ If you need some SFD-only data, the right way to get it is through implementing,
 ## D6: CID-keyed fonts<a name="D6"/>
 <sup>[Quick link to section](#D6)</sup><!-- QUICKLINK -->
 
-CID-keyed fonts are a legacy font format, _including_ so-called "SFNT-wrapped" CID-keyed fonts. Of course, we still will merge code that fixes them, but making new ones especially is not a development priority.
+CID-keyed fonts are a legacy font format, _including_ so-called "SFNT-wrapped" CID-keyed fonts. Of course, we still will merge code that fixes them, but making new ones (especially) is not a development priority.
 
 To use a CID-keyed font as the base of a new font, you should flatten it first. See [&numero;3955](https://github.com/fontforge/fontforge/pull/3955#issuecomment-640979727) for more information.
