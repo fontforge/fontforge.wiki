@@ -16,9 +16,9 @@ cmake ..
 make -j4
 ```
 
-Unlike autotools, this build system *requires* out of source builds. In this case, I chose the `build` folder, but you could have named it anything, even placing it outside of the repo altogether. I suggest you use the `build` folder though, as the `.gitignore` has been configured to ignore it.
+Unlike autotools, this build system *requires* out of source builds. In this case, I chose the `build` folder, but you could have named it anything, even placing it outside of the repo altogether. We suggest that you use the `build` folder though, as the `.gitignore` has been configured to ignore it.
 
-When no arguments are specified, sensible defaults are chosen (as much as possible). This means:
+Usually sensible defaults, as follow, prevail in absence of specified arguments.
 * Building with the GUI enabled (GDK3 by default)
 * Building with all dependencies enabled
 
@@ -29,10 +29,13 @@ There are a number of configuration options that influence the build. These are 
 
 For `BOOL` options that default to true, if it requires a dependency, the build will fail if that dependency is not found. `AUTO` options are tri-state Boolean values. They are often used for dependencies where it is not a hard-failure if they are not found.
 
-libuninameslist is generally required for correct operation. If you do not have root access on the system, you can build it in a separate directory and then link against it in place.
+Other common build issues are as follows.
+* libuninameslist is a build dependency, generally available only from its FontForge repository. If you do not have root access on the system, you can build it in a separate directory and then link against it in place.
+* Many systems still default to Python 2.7 and hardwire sphinx-build to use it. Building requires significant overrides of Python defaults. It is not possible to override sphinx-build and thus impossible to build documentation.
+The following build command hardcodes a non-installed location of libuninameslist, overrides Python defaults to use 3, and disables building of documentation.
 
 ```
-cmake -DCMAKE_PREFIX_PATH=/path/to/libuninameslist/.libs -DLibuninameslist_INCLUDE_DIRS=/path/to/libuninameslist -DFONTFORGE_INSTALL_PREFIX=/usr/local -DPYTHON_INCLUDE_DIR=$(python3 -c "from distutils.sysconfig import get_python_inc; print(get_python_inc())") -DPYTHON_LIBRARY=$(python3 -c "import distutils.sysconfig as sysconfig; print(sysconfig.get_config_var('LIBDIR'))") .. ; env PYTHON=python3 make ;
+env PYTHON=python3 cmake -DENABLE_DOCS=off -DCMAKE_PREFIX_PATH=/path/to/libuninameslist/.libs -DLibuninameslist_INCLUDE_DIRS=/path/to/libuninameslist -DFONTFORGE_INSTALL_PREFIX=/usr/local -DPYTHON_INCLUDE_DIR=$(python3 -c "from distutils.sysconfig import get_python_inc; print(get_python_inc())") -DPYTHON_LIBRARY=$(python3 -c "import distutils.sysconfig as sysconfig; print(sysconfig.get_config_var('LIBDIR'))") .. ; env PYTHON=python3 make ;
 ```
 
 <details><summary>Click to expand</summary>
