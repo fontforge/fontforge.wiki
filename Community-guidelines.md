@@ -57,7 +57,7 @@ That is not to say that our community is a free-for-all. Community members are e
 
 Our bug tracker has a _limited_, but important purpose. It is to track bug reports and feature requests. An issue does not need to be closed if a workaround is found unless the workaround is sufficient to solve the issue.
 
-Our tracker is not a forum, it is not a social network, and it is not a place to announce your projects. All of these things should happen at either our user mailing list (fontforge-users@lists.sourceforge.net) or our IRC channel (#fontforge at irc.freenode.net).
+Our tracker is not a forum, it is not a social network, and it is not a place to announce your projects. All of these things should happen at either our user mailing list (fontforge-users@lists.sourceforge.net) or our IRC channel (#fontforge at irc.libra.chat).
 
 ### G2A: Wish lists<a name="G2A"/>
 <sup>[Quick link to section](#G2A)</sup><!-- QUICKLINK -->
@@ -95,9 +95,11 @@ Currently via SourceForge, `lists.sourceforge.net`:
 ### G3B: IRC<a name="G3B"/>
 <sup>[Quick link to section](#G3B)</sup><!-- QUICKLINK -->
 
-Currently `irc.freenode.net #fontforge`.
+Currently `irc.libra.chat #fontforge`.
 
 For rapid communication among developers and users. @ctrlcctrlv always idles here, but doesn't always reply quickly. Please don't ask whether you may ask a question, just ask it, and please be ready to wait possibly 12 hours or longer for a reply. It may be wise to email the mailing list if a reply is not forthcoming, and link it in IRC, or mail the list first then link it in IRC.
+
+<sub>(Note: The channel was moved from Freenode on 11 June 2021 due to the [Andrew Lee incident](https://www.theregister.com/2021/05/19/freenode_staff_resigns/), which caused most large channels, including #httpd, #ubuntu, and #archlinux to leave, as well as most of Freenode's staff.)</sub>
 
 ### G3C: Microblogging<a name="G3C"/>
 <sup>[Quick link to section](#G3C)</sup><!-- QUICKLINK -->
