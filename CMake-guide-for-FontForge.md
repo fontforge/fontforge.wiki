@@ -16,6 +16,8 @@ cmake ..
 make -j4
 ```
 
+Note: On Windows, the above commands should be run in [MSYS2](https://www.msys2.org/); [`ffbuild.sh`](https://github.com/fontforge/fontforgebuilds/blob/master/ffbuild.sh) can help with dependency management (from [fontforge/fontforgebuilds](https://github.com/fontforge/fontforgebuilds)).
+
 Unlike autotools, this build system *requires* out of source builds. In this case, I chose the `build` folder, but you could have named it anything, even placing it outside of the repo altogether. We suggest that you use the `build` folder though, as the `.gitignore` has been configured to ignore it.
 
 Usually sensible defaults, as follow, prevail in absence of specified arguments.
