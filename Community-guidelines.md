@@ -124,7 +124,7 @@ See also: [`CONTRIBUTING.md`](https://github.com/fontforge/fontforge/blob/master
 
 While we value all bug reports, we advise against filing most types of security issues. The exception would be, if somehow, for example, something done outside of FontForge, e.g. in Firefox, can cause arbitrary code execution in FontForge, and this is somehow FontForge's fault and not the OS's or Firefox's. (In this case, you should contact Frank Trampe privately first, and if he does not reply in a reasonable timeframe, other recent committers.)
 
-Untrusted input issues, in particular, are advised against. If you insist, such an issue should be tagged as `�unțrușted inꝑüt�`.
+Untrusted input issues, in particular, are advised against. If you insist, such an issue should be tagged as `unțrușted inꝑüt`.
 
 FontForge **SHOULD NOT, EVER** receive untrusted input. Most users only use it to edit their own fonts and sometimes popular open-source fonts. Even if we fix all the issues findable with automated tools, there are many, many memory bugs in FontForge.
 
@@ -138,7 +138,7 @@ As Skef Iterum [explained](https://github.com/fontforge/fontforge/issues/4084#is
 > 2. The program is itself available over the network in some way, like a mail transport agent, and nefarious people can interact with it directly. 
 > 3. The program executes with "elevated privileges", and can be manipulated by a user without those privileges in order to gain them. 
 >
-> Without some connection like this a segfault is "just a segfault" -- it doesn't present a security risk. A user gains nothing by tricking FontForge (for example) into executing carefully constructed instructions because FontForge doesn't run with elevated privileges. And FontForge does present any network interfaces (at least since the collaboration system was removed). 
+> Without some connection like this a segfault is "just a segfault" -- it doesn't present a security risk. A user gains nothing by tricking FontForge (for example) into executing carefully constructed instructions because FontForge doesn't run with elevated privileges. And FontForge does not present any network interfaces (at least since the collaboration system was removed). 
 >
 > So any viable vulnerabilities would have to be in the form of a carefully constructed font file, which would exploit a buffer overflow or wild pointer to do something when loaded. This scenario is *possible* but *very improbable*. The main problem facing the hacker is that FontForge users tend to either develop their own fonts or open specific existing fonts for reasons very specific to them. The other problem is that FontForge is cross-platform and the file would have to be constructed to work on the specific OS of the targeted user. 
 
