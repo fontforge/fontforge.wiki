@@ -129,3 +129,15 @@ There are a number of methods to influence what libraries CMake will detect. How
 * Set `PKG_CONFIG_PATH` to influence packages detected by pkg-config
 * Set `CMAKE_FIND_ROOT_PATH`
 * Set package specific hints. E.g. [here](https://cmake.org/cmake/help/v3.12/module/FindPython3.html#hints) for Python
+
+## Needed packages for various distributions
+Feel free to update; if you have no wiki access please open a documentation issue.
+### Ubuntu as of 21.04
+#### Required
+* libgdk-pixbuf-2.0-dev
+* libgtk-3-dev
+* libpython3-dev
+* libspiro-dev
+#### Optional
+* ninja-build
+* ccache
